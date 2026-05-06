@@ -1,6 +1,6 @@
 from google import genai
 
-client = genai.Client(api_key="AIzaSyAkAyRTJpZ-W7WlO_mD1LYCJ95PGrGH6NQ")
+client = genai.Client(api_key="AIzaSyDAaWqXNW4ZJdPVcWXEBV99AK4SykKfuD4")
 
 
 def ask_ai(prompt):
