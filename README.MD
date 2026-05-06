@@ -77,3 +77,11 @@ setx GEMINI_API_KEY "your_api_key_here"
 ## 👨‍💻 Author
 
 Suraj Bhagade
+## 📸 Screenshots
+
+### Main UI
+![UI](assets/screenshots/ui.png)
+
+### Chat Example
+![Chat](assets/screenshots/chat.png)
+
