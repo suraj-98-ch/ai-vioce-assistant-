@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Assistant</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- 🎨 BACKGROUND ANIMATION -->
+<canvas id="canvasOne"></canvas>
+
+<div class="app">
+
+    <div class="header">
+        🤖 AI Assistant
+    </div>
+
+    <div id="chat" class="chat-box"></div>
+
+    <div id="typing" class="typing hidden"> 
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+    </div>
+
+    <div class="input-area">
+        <input id="inputBox" type="text" placeholder="Type your message..." />
+        <button onclick="sendMessage()">Send</button>
+        <button onclick="startListening()" class="mic-btn">🎤</button>
+    </div>
+
+</div>
+
+<!-- EEL -->
+<script src="/eel.js"></script>
+
+<!-- 🎨 ANIMATION FIRST -->
+<script src="js/animation.js"></script>
+
+<!-- 🧠 LOGIC -->
+<script src="js/main.js"></script>
+
+</body>
+</html>
